@@ -2,7 +2,7 @@
 
 Curated coursework repository & interactive web hub for **SST Introduction to Problem Solving (Term 2)** combining Scaler problem sets, lecture PDFs, structured study notes, cheat sheets, homework walkthroughs, Jupyter notebooks, execution flow diagrams, executable Java implementations, and interactive algorithm visualizers.
 
-- **Live Website (GitHub Pages):** [https://yahoshuva138.github.io/IPS-VISUALIZER/](https://yahoshuva138.github.io/IPS-VISUALIZER/)
+- **Live Website (GitHub Pages / Vercel):** [https://yahoshuva138.github.io/IPS-VISUALIZER/](https://yahoshuva138.github.io/IPS-VISUALIZER/) *(static root `.`, no build command required)*
 - **Refresh Website Data** *(after adding new problems or notes)*:
   ```powershell
   python scripts/build_site_data.py
